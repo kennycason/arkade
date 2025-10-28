@@ -11,12 +11,12 @@ private fun mainMenuLoop() {
         println()
         println("-- Main Menu --")
         println("1) Blackjack")
-        println("2) Poker")
+        println("2) Solitaire")
         println("3) Memory")
         println("q) Quit")
         when (Cli.prompt("Select option: ").lowercase()) {
             "1", "b", "blackjack" -> runBlackjack()
-            "2", "p", "poker" -> runPoker()
+            "2", "s", "solitaire" -> runSolitaire()
             "3", "m", "memory" -> runMemory()
             "q", "quit", "exit" -> return
             else -> println("Invalid selection. Please choose 1, 2, 3, or q.")
@@ -24,10 +24,8 @@ private fun mainMenuLoop() {
     }
 }
 
-private fun runPoker() {
-    println()
-    println("-- Poker --")
-    println("Poker mode is not implemented yet. Coming soon!")
+private fun runSolitaire() {
+    runSolitaireLoop()
 }
 
 private fun runMemory() {
